@@ -1,0 +1,129 @@
+{
+ "id": "ecabd23b6c6ee6016",
+ "title": "한국 소비자물가 소폭 하락",
+ "one_liner": "한국의 소비자물가지수가 지난달보다 소폭 하락했어요.",
+ "why_now": "물가가 오르면 물건 값이 비싸져 생활비 부담이 늘어나요.",
+ "impact_line": "생활 물가가 안정될 가능성이 있어요.",
+ "raw_title": "한국 소비자물가 2026-09 발표",
+ "category": "MACRO",
+ "status": "active",
+ "origin": "official_event",
+ "sources": 0,
+ "importance": 115,
+ "last_update": "2026-12-05T14:32:30.133419+00:00",
+ "event_at": "2026-12-03T20:56:18.788159+00:00",
+ "has_visual": true,
+ "headline_stat": {
+  "label": "KR 소비자물가지수",
+  "value": "120.4",
+  "unit": "",
+  "delta_text": "-0.33",
+  "direction": "down",
+  "prev_text": "직전 120.73"
+ },
+ "spark": [
+  2.82,
+  2.73
+ ],
+ "icon": "🌡️",
+ "details": [
+  "11월 소비자물가지수는 120.4였어요.",
+  "10월 소비자물가지수는 120.73이었어요.",
+  "9월 소비자물가지수는 120.43이었어요."
+ ],
+ "effects": [
+  "물가가 안정되면 가계의 소비 여력이 늘어날 수 있어요!"
+ ],
+ "model": "gemini-2.5-flash-lite",
+ "visual": {
+  "type": "kr_cpi_yoy",
+  "chart": "line",
+  "title": "한국 소비자물가 상승률 YoY (최근 3년)",
+  "unit": "%",
+  "source": "한국은행 ECOS",
+  "series": [
+   {
+    "t": "2026-10",
+    "v": 2.82
+   },
+   {
+    "t": "2026-11",
+    "v": 2.73
+   }
+  ]
+ },
+ "anchors": [
+  {
+   "entity": "KR",
+   "metric": "소비자물가지수",
+   "value": 120.4,
+   "unit": "",
+   "prev": 120.73,
+   "period": "2026-11",
+   "source": "ECOS"
+  },
+  {
+   "entity": "KR",
+   "metric": "소비자물가지수",
+   "value": 120.73,
+   "unit": "",
+   "prev": 120.43,
+   "period": "2026-10",
+   "source": "ECOS"
+  },
+  {
+   "entity": "KR",
+   "metric": "소비자물가지수",
+   "value": 120.43,
+   "unit": "",
+   "prev": 120.05,
+   "period": "2026-09",
+   "source": "ECOS"
+  }
+ ],
+ "headlines": [],
+ "timeline": [
+  {
+   "kind": "official",
+   "title": "ECOS 소비자물가 202611 신규 관측",
+   "source": "ECOS",
+   "url": "https://ecos.bok.or.kr",
+   "at": "2026-12-03T20:56:18.788159+00:00"
+  },
+  {
+   "kind": "official",
+   "title": "ECOS 소비자물가 202610 신규 관측",
+   "source": "ECOS",
+   "url": "https://ecos.bok.or.kr",
+   "at": "2026-11-04T02:09:04.993723+00:00"
+  },
+  {
+   "kind": "official",
+   "title": "ECOS 소비자물가 202609 신규 관측",
+   "source": "ECOS",
+   "url": "https://ecos.bok.or.kr",
+   "at": "2026-10-03T23:41:37.871467+00:00"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "소비자물가",
+   "easy": "우리가 사는 물건·서비스 값이 오른 정도예요.",
+   "example": "오르면 같은 돈으로 살 수 있는 게 줄어요."
+  },
+  {
+   "term": "소비자물가지수",
+   "easy": "우리 생활과 밀접한 상품과 서비스의 가격 변동을 나타내는 지수예요.",
+   "example": "소비자물가지수가 오르면 장바구니 물가가 비싸져요."
+  }
+ ],
+ "related": [
+  {
+   "id": "e57ab9b464cbfb0a3",
+   "title": "미국 CPI 2026-09 발표",
+   "category": "MACRO",
+   "shared": []
+  }
+ ],
+ "created_at": "2026-10-03T23:41:37.871467+00:00"
+}
