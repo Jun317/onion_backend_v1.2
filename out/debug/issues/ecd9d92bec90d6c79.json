@@ -1,0 +1,231 @@
+{
+ "id": "ecd9d92bec90d6c79",
+ "title": "미 연준 기준금리 변동 (3.88%)",
+ "category": "RATE",
+ "status": "active",
+ "origin": "official_event",
+ "frozen": 1,
+ "anchor_key": "Fed|RATE|2026-09",
+ "entity_keys": [
+  "FED"
+ ],
+ "seen_sources": 0,
+ "importance": 150,
+ "created_at": "2026-09-18T22:25:36.268309+00:00",
+ "last_update": "2026-12-12T08:52:18.445060+00:00",
+ "members": [],
+ "anchors": [
+  {
+   "entity": "Fed",
+   "metric": "기준금리",
+   "value": 4.14,
+   "unit": "%",
+   "prev": 3.89,
+   "period": "2026-12",
+   "source": "FRED",
+   "trust": "official",
+   "observed_at": "2026-12-12T03:10:06.026493+00:00"
+  },
+  {
+   "entity": "Fed",
+   "metric": "변동폭",
+   "value": 25.0,
+   "unit": "bp",
+   "prev": null,
+   "period": "2026-12",
+   "source": "FRED",
+   "trust": "official",
+   "observed_at": "2026-12-12T03:10:06.026493+00:00"
+  },
+  {
+   "entity": "Fed",
+   "metric": "기준금리",
+   "value": 3.89,
+   "unit": "%",
+   "prev": 3.88,
+   "period": "2026-11",
+   "source": "FRED",
+   "trust": "official",
+   "observed_at": "2026-12-01T23:37:14.906719+00:00"
+  },
+  {
+   "entity": "Fed",
+   "metric": "변동폭",
+   "value": 1.0,
+   "unit": "bp",
+   "prev": null,
+   "period": "2026-11",
+   "source": "FRED",
+   "trust": "official",
+   "observed_at": "2026-12-01T23:37:14.906719+00:00"
+  },
+  {
+   "entity": "Fed",
+   "metric": "기준금리",
+   "value": 3.88,
+   "unit": "%",
+   "prev": 3.63,
+   "period": "2026-09",
+   "source": "FRED",
+   "trust": "official",
+   "observed_at": "2026-09-18T22:25:36.268309+00:00"
+  },
+  {
+   "entity": "Fed",
+   "metric": "변동폭",
+   "value": 25.0,
+   "unit": "bp",
+   "prev": null,
+   "period": "2026-09",
+   "source": "FRED",
+   "trust": "official",
+   "observed_at": "2026-09-18T22:25:36.268309+00:00"
+  }
+ ],
+ "timeline": [
+  {
+   "kind": "official",
+   "title": "FRED DFF 2026-12-10 = 4.14",
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/series/DFF",
+   "at": "2026-12-12T03:10:06.026493+00:00"
+  },
+  {
+   "kind": "official",
+   "title": "FRED DFF 2026-11-30 = 3.89",
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/series/DFF",
+   "at": "2026-12-01T23:37:14.906719+00:00"
+  },
+  {
+   "kind": "official",
+   "title": "FRED DFF 2026-09-17 = 3.88",
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org/series/DFF",
+   "at": "2026-09-18T22:25:36.268309+00:00"
+  }
+ ],
+ "llm": {
+  "model": "gemini-2.5-flash-lite",
+  "created_at": "2026-12-12T08:52:35.411077+00:00",
+  "payload": {
+   "category": "RATE",
+   "anchors": [
+    {
+     "entity": "Fed",
+     "metric": "기준금리",
+     "value": 4.14,
+     "unit": "%",
+     "prev": 3.89,
+     "period": "2026-12",
+     "source": "FRED"
+    },
+    {
+     "entity": "Fed",
+     "metric": "변동폭",
+     "value": 25.0,
+     "unit": "bp",
+     "prev": null,
+     "period": "2026-12",
+     "source": "FRED"
+    },
+    {
+     "entity": "Fed",
+     "metric": "기준금리",
+     "value": 3.89,
+     "unit": "%",
+     "prev": 3.88,
+     "period": "2026-11",
+     "source": "FRED"
+    },
+    {
+     "entity": "Fed",
+     "metric": "변동폭",
+     "value": 1.0,
+     "unit": "bp",
+     "prev": null,
+     "period": "2026-11",
+     "source": "FRED"
+    },
+    {
+     "entity": "Fed",
+     "metric": "기준금리",
+     "value": 3.88,
+     "unit": "%",
+     "prev": 3.63,
+     "period": "2026-09",
+     "source": "FRED"
+    },
+    {
+     "entity": "Fed",
+     "metric": "변동폭",
+     "value": 25.0,
+     "unit": "bp",
+     "prev": null,
+     "period": "2026-09",
+     "source": "FRED"
+    }
+   ],
+   "headlines": [
+    "미 연준 기준금리 변동 (3.88%)"
+   ],
+   "official_lines": []
+  },
+  "raw_response": "{\n  \"title\": \"미국 기준금리 인상\",\n  \"one_liner\": \"미국 연준이 기준금리를 0.25%p 올려 연 4.14%가 됐어요.\",\n  \"why_now\": \"금리가 오르면 대출 이자가 늘어 가계 부담이 커지는 게 보통이에요.\",\n  \"impact_line\": \"변동금리 대출 이자 부담이 늘어날 수 있어요.\",\n  \"details\": [\n    \"미국 연준이 기준금리를 0.25%p 올렸어요.\",\n    \"새 기준금리는 연 4.14%예요.\",\n    \"이전 기준금리는 연 3.89%였어요.\",\n    \"지난 9월에도 0.25%p 올린 바 있어요.\"\n  ],\n  \"visual_type\": \"us_policy_rate\",\n  \"effects\": [\n    \"은행 대출 이자 부담이 늘어날 수 있어요!\",\n    \"소비와 투자가 위축될 수 있어요!\"\n  ],\n  \"glossary\": [\n    {\n      \"term\": \"미국 연준\",\n      \"easy\": \"미국의 중앙은행으로, 나라 경제를 관리하고 돈의 흐름을 조절해요.\",\n      \"example\": \"미국 연준이 금리를 올리면 한국 은행도 금리를 올릴 수 있어요.\"\n    },\n    {\n      \"term\": \"bp\",\n      \"easy\": \"기준금리 같은 수치가 얼마나 변했는지 나타내는 단위예요. 1%는 100bp예요.\",\n      \"example\": \"기준금리가 25bp 오르면 0.25%p 오르는 거예요.\"\n    }\n  ]\n}",
+  "attempts": [
+   {
+    "model": "gemini-2.5-flash-lite",
+    "errors": [
+     "effects[1] 느낌표 종결 아님"
+    ]
+   },
+   {
+    "model": "gemini-2.5-flash-lite",
+    "errors": []
+   }
+  ],
+  "output": {
+   "title": "미국 기준금리 인상",
+   "one_liner": "미국 연준이 기준금리를 0.25%p 올려 연 4.14%가 됐어요.",
+   "why_now": "금리가 오르면 대출 이자가 늘어 가계 부담이 커지는 게 보통이에요.",
+   "details": [
+    "미국 연준이 기준금리를 0.25%p 올렸어요.",
+    "새 기준금리는 연 4.14%예요.",
+    "이전 기준금리는 연 3.89%였어요.",
+    "지난 9월에도 0.25%p 올린 바 있어요."
+   ],
+   "effects": [
+    "은행 대출 이자 부담이 늘어날 수 있어요!",
+    "소비와 투자가 위축될 수 있어요!"
+   ],
+   "visual_type": "us_policy_rate"
+  },
+  "fact_hash": "f2b0667aeb1d9df3aed94e6df8889b573785068d"
+ },
+ "review": null,
+ "glossary": [
+  {
+   "term": "기준금리",
+   "easy": "나라 전체 이자의 '기준점'이 되는 값이에요.",
+   "example": "이게 오르면 내 대출 이자도 대체로 같이 올라요."
+  },
+  {
+   "term": "연준",
+   "easy": "미국의 돈을 관리하는 중앙은행(Fed)이에요.",
+   "example": "미국의 이자를 여기서 정해요."
+  },
+  {
+   "term": "금리",
+   "easy": "돈을 빌리거나 맡길 때 붙는 이자의 비율이에요.",
+   "example": "높을수록 이자를 더 내거나 더 받아요."
+  }
+ ],
+ "related": [
+  {
+   "id": "e0b15169542ff821a",
+   "title": "한국은행 기준금리 인상 (3.25%)",
+   "category": "RATE",
+   "shared": []
+  }
+ ]
+}
