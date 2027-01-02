@@ -1,0 +1,131 @@
+{
+ "id": "cc49e827c42ade4a6",
+ "title": "Isaya Yunge New Year Post Praises Tanzanian Roots Over Kenya  Murima",
+ "category": "POLICY",
+ "status": "active",
+ "origin": "cluster",
+ "frozen": 1,
+ "anchor_key": null,
+ "entity_keys": [],
+ "seen_sources": 2,
+ "importance": 80,
+ "created_at": "2027-01-02T15:32:51.699787+00:00",
+ "last_update": "2027-01-02T15:32:51.702584+00:00",
+ "members": [
+  {
+   "id": "485a6c7696e513d105efb6c73e9c2d722ccaa2c5",
+   "source": "breitbart.com",
+   "tier": "wire",
+   "url": "https://www.breitbart.com/politics/2026/12/31/xi-jinping-gives-feel-good-new-years-speech-celebrating-steady-and-solid-advances/",
+   "title": "Xi Jinping Delivers Feel - Good New Year Speech",
+   "published_at": "2027-01-01T21:15:00+00:00",
+   "is_dup": 0,
+   "sim_to_centroid": 0.9613
+  },
+  {
+   "id": "135e9975ea1f6a8da97f4f45ae0feb4ebc444077",
+   "source": "kenya-today.com",
+   "tier": "wire",
+   "url": "https://kenya-today.com/report-isaya-yunges-new-year-post-praises-tanzanian-roots-over-kenyas-murima-50080/",
+   "title": "Isaya Yunge New Year Post Praises Tanzanian Roots Over Kenya  Murima",
+   "published_at": "2027-01-01T21:00:00+00:00",
+   "is_dup": 0,
+   "sim_to_centroid": 0.9613
+  }
+ ],
+ "anchors": [],
+ "timeline": [
+  {
+   "kind": "headline",
+   "title": "Xi Jinping Delivers Feel - Good New Year Speech",
+   "source": "breitbart.com",
+   "url": "https://www.breitbart.com/politics/2026/12/31/xi-jinping-gives-feel-good-new-years-speech-celebrating-steady-and-solid-advances/",
+   "at": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "kind": "headline",
+   "title": "Isaya Yunge New Year Post Praises Tanzanian Roots Over Kenya  Murima",
+   "source": "kenya-today.com",
+   "url": "https://kenya-today.com/report-isaya-yunges-new-year-post-praises-tanzanian-roots-over-kenyas-murima-50080/",
+   "at": "2027-01-01T21:00:00+00:00"
+  }
+ ],
+ "llm": {
+  "model": "template",
+  "created_at": "2027-01-02T15:33:47.655591+00:00",
+  "payload": {
+   "category": "POLICY",
+   "anchors": [],
+   "headlines": [
+    "Xi Jinping Delivers Feel - Good New Year Speech",
+    "Isaya Yunge New Year Post Praises Tanzanian Roots Over Kenya  Murima"
+   ],
+   "official_lines": []
+  },
+  "raw_response": "{\"title\": \"시진핑 신년사 발표\", \"one_liner\": \"시진핑 주석이 새해를 맞아 국민들에게 희망적인 메시지를 전했어요.\", \"why_now\": \"국가 지도자의 신년사는 그 해의 국정 방향과 정책 의지를 엿볼 수 있는 중요한 기회예요.\", \"impact_line\": \"새해 경제 정책 방향에 대한 힌트를 얻을 수 있어요.\", \"details\": [\"시진핑 주석이 새해를 맞아 연설을 했어요.\", \"연설 내용은 국민들에게 희망을 주는 내용이었어요.\"], \"visual_type\": \"none\", \"effects\": [], \"glossary\": [{\"term\": \"신년사\", \"easy\": \"새해를 맞아 지도자가 발표하는 연설이에요.\", \"example\": \"대통령 신년사는 새해 국정 운영 방향을 알려줘요.\"}], \"market_impact\": \"This news is unlikely to have a direct impact on financial markets.\"}",
+  "attempts": [
+   {
+    "model": "gemini-2.5-flash-lite",
+    "errors": [
+     "details 3문장 미만",
+     "effects 1~2문장 아님"
+    ]
+   },
+   {
+    "model": "",
+    "errors": [
+     "전 프로바이더 응답 실패"
+    ]
+   }
+  ],
+  "output": {
+   "title": "Xi Jinping Delivers…",
+   "one_liner": "Xi Jinping Delivers Feel - Good New Year Speech",
+   "why_now": null,
+   "details": [
+    "Xi Jinping Delivers Feel - Good New Year Speech",
+    "Isaya Yunge New Year Post Praises Tanzanian Roots Over Kenya  Murima"
+   ],
+   "effects": [],
+   "visual_type": "none"
+  },
+  "fact_hash": "6994de4685c1771b990eafa4f5bba46434972286"
+ },
+ "review": {
+  "reason": "{\"summary\": \"LLM 검증 실패 → 템플릿 폴백\", \"attempts\": [{\"model\": \"gemini-2.5-flash-lite\", \"errors\": [\"details 3문장 미만\", \"effects 1~2문장 아님\"]}, {\"model\": \"\", \"errors\": [\"전 프로바이더 응답 실패\"]}]}",
+  "at": "2027-01-02T15:33:47.655451+00:00"
+ },
+ "glossary": [],
+ "related": [
+  {
+   "id": "c596e4739fef46762",
+   "title": "This Vital Resource Could Be the Next Great Investment",
+   "category": "POLICY",
+   "shared": []
+  },
+  {
+   "id": "ca712bf3dce6fa4be",
+   "title": "Trump threat to boost auto tariffs on Canada has  no upside  for United States : Volpe",
+   "category": "POLICY",
+   "shared": []
+  },
+  {
+   "id": "cfb7988e7bd99bb18",
+   "title": "2026 In Review",
+   "category": "POLICY",
+   "shared": []
+  },
+  {
+   "id": "c649d1e87e3d14013",
+   "title": "Chief Justice John Roberts Never Named Trump in His Year - End Report , but Cited Truman Unsent 6 - 3 Letter",
+   "category": "POLICY",
+   "shared": []
+  },
+  {
+   "id": "c7e2429db88113595",
+   "title": "Govt to borrow Rs 2 . 88 lakh crore via T - bills in Jan - March , shifts focus to shorter maturities",
+   "category": "POLICY",
+   "shared": []
+  }
+ ]
+}

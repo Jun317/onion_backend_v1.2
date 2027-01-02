@@ -1,0 +1,113 @@
+{
+ "id": "c0431128b5f25a7a2",
+ "title": "120th Congress To Convene Sunday | News Radio 570 WWNC",
+ "category": "RATE",
+ "status": "active",
+ "origin": "cluster",
+ "frozen": 1,
+ "anchor_key": null,
+ "entity_keys": [],
+ "seen_sources": 2,
+ "importance": 110,
+ "created_at": "2027-01-02T15:32:51.698159+00:00",
+ "last_update": "2027-01-02T15:32:51.702433+00:00",
+ "members": [
+  {
+   "id": "5fcdb7a62f5bbb9b2cfebc08909c8cc3d37d63db",
+   "source": "whyn.iheart.com",
+   "tier": "wire",
+   "url": "https://whyn.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday/",
+   "title": "120th Congress To Convene Sunday | NewsRadio 560 WHYN",
+   "published_at": "2027-01-01T21:15:00+00:00",
+   "is_dup": 0,
+   "sim_to_centroid": 0.9968
+  },
+  {
+   "id": "a97d5ef41992eefc064c0d97cdfe548f92abae68",
+   "source": "wwnc.iheart.com",
+   "tier": "wire",
+   "url": "https://wwnc.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday/",
+   "title": "120th Congress To Convene Sunday | News Radio 570 WWNC",
+   "published_at": "2027-01-01T21:00:00+00:00",
+   "is_dup": 0,
+   "sim_to_centroid": 0.9967
+  }
+ ],
+ "anchors": [],
+ "timeline": [
+  {
+   "kind": "headline",
+   "title": "120th Congress To Convene Sunday | NewsRadio 560 WHYN",
+   "source": "whyn.iheart.com",
+   "url": "https://whyn.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday/",
+   "at": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "kind": "headline",
+   "title": "120th Congress To Convene Sunday | News Radio 570 WWNC",
+   "source": "wwnc.iheart.com",
+   "url": "https://wwnc.iheart.com/content/2027-01-01-120th-congress-to-convene-sunday/",
+   "at": "2027-01-01T21:00:00+00:00"
+  }
+ ],
+ "llm": {
+  "model": "template",
+  "created_at": "2027-01-02T15:33:15.809200+00:00",
+  "payload": {
+   "category": "RATE",
+   "anchors": [],
+   "headlines": [
+    "120th Congress To Convene Sunday | NewsRadio 560 WHYN",
+    "120th Congress To Convene Sunday | News Radio 570 WWNC"
+   ],
+   "official_lines": []
+  },
+  "raw_response": "{\"title\": \"미국 의회 개원\", \"one_liner\": \"미국 의회가 새해를 맞아 개원했어요.\", \"why_now\": \"새해를 맞아 의회가 열리면 새로운 법안 논의가 시작될 수 있어요.\", \"impact_line\": null, \"details\": [\"미국 의회가 120번째 회기로 개원했어요.\"], \"visual_type\": \"none\", \"effects\": [], \"glossary\": [], \"impact_line\": null}",
+  "attempts": [
+   {
+    "model": "gemini-2.5-flash-lite",
+    "errors": [
+     "details 3문장 미만",
+     "effects 1~2문장 아님"
+    ]
+   },
+   {
+    "model": "",
+    "errors": [
+     "전 프로바이더 응답 실패"
+    ]
+   }
+  ],
+  "output": {
+   "title": "120th Congress To…",
+   "one_liner": "120th Congress To Convene Sunday | NewsRadio 560…",
+   "why_now": null,
+   "details": [
+    "120th Congress To Convene Sunday | NewsRadio 560 WHYN",
+    "120th Congress To Convene Sunday | News Radio 570 WWNC"
+   ],
+   "effects": [],
+   "visual_type": "kr_base_rate"
+  },
+  "fact_hash": "5fd2139d7d1bde95874182895f39c88f04332daa"
+ },
+ "review": {
+  "reason": "{\"summary\": \"LLM 검증 실패 → 템플릿 폴백\", \"attempts\": [{\"model\": \"gemini-2.5-flash-lite\", \"errors\": [\"details 3문장 미만\", \"effects 1~2문장 아님\"]}, {\"model\": \"\", \"errors\": [\"전 프로바이더 응답 실패\"]}]}",
+  "at": "2027-01-02T15:33:15.809089+00:00"
+ },
+ "glossary": [],
+ "related": [
+  {
+   "id": "ecd9d92bec90d6c79",
+   "title": "미 연준 기준금리 변동 (3.88%)",
+   "category": "RATE",
+   "shared": []
+  },
+  {
+   "id": "e0b15169542ff821a",
+   "title": "한국은행 기준금리 인상 (3.25%)",
+   "category": "RATE",
+   "shared": []
+  }
+ ]
+}
